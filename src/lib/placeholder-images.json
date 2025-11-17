@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "doctor-video",
+      "description": "A doctor explaining a case to a patient.",
+      "imageUrl": "https://images.unsplash.com/photo-1666214277730-e9c7e755e5a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkb2N0b3IlMjBwYXRpZW50fGVufDB8fHx8MTc2MzMyMTIwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor patient"
+    }
+  ]
+}
